@@ -1449,3 +1449,44 @@ html.campaign-home.chapter-scroll-ready {
     transform: none;
   }
 }
+
+/* Navidad 2026 — intervención editorial reversible. */
+:root {
+  --font-light: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  --font-regular: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+}
+.site-header, .campaign-home .site-header.is-condensed,
+.campaign-home .site-header:not(.is-condensed):is(:hover, :focus-within) { border-bottom: 0; }
+.campaign-home .site-header:not(.is-condensed):not(:hover):not(:focus-within) { background: linear-gradient(180deg, rgb(24 29 24 / 44%), transparent); }
+.holiday-edition { display: block; font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; margin-bottom: 20px; }
+.campaign-home .campaign-copy h1 { font-weight: 300; letter-spacing: -.025em; }
+.holiday-note { width: min(100%, 650px); margin: 0 auto; display: grid; justify-items: center; gap: 20px; padding: clamp(28px,5vw,64px) 0; scroll-margin-top: 80px; }
+.holiday-note .eyebrow { color: #354638; }
+.holiday-note h2 { font-size: clamp(30px,4vw,46px); }
+.holiday-note p { max-width: 48ch; margin: 0; }
+.holiday-note .holiday-signature { font-size: 13px; letter-spacing: .08em; color: #682f35; }
+.campaign-home .maker-screen { background: #f5f1e9; }
+.campaign-home .maker-screen > h2 { font-size: clamp(18px,2vw,25px); color: #6a6157; }
+.site-header.is-condensed .holiday-nav, #mobile-navigation .holiday-nav { color: #682f35; }
+.site-footer { background: #354638; color: #f5f1e9; }
+.site-footer > .wrap a, .site-footer > .wrap p, .site-footer > .wrap .footer-label { color: inherit; }
+.site-footer > .wrap .footer-bottom { color: #f5f1e9; border-top-color: rgb(245 241 233 / 28%); }
+.site-footer > .wrap a:focus-visible { outline-color: #f5f1e9; }
+.site-footer .launch-section { color: var(--color-ink); }
+.site-footer .launch-section a { color: var(--color-ink); }
+.site-footer .launch-section .small { color: var(--color-muted); }
+.site-footer .launch-section .form-status.error { color: var(--color-error); }
+.site-header:not(.is-condensed):not(.campaign-home .site-header) .holiday-nav,
+.campaign-home .site-header:not(.is-condensed):is(:hover, :focus-within) .holiday-nav { color: #682f35; }
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .campaign-home .site-header.is-condensed .collection-nav { gap: 20px; }
+  .campaign-home .site-header.is-condensed .collection-nav a { letter-spacing: .12em; }
+}
+@media (max-width: 599px) {
+  .campaign-home .campaign-copy { padding-inline: clamp(28px, 10vw, 52px); }
+  .campaign-home .campaign-copy h1 { font-size: clamp(26px, 7vw, 32px); }
+  .holiday-note { overflow-wrap: anywhere; }
+}
+.site-footer .wordmark img { filter: brightness(0) invert(1); }
+@media(max-width:599px) { .holiday-edition { margin-bottom: 14px; } .holiday-note { gap: 16px; } }
