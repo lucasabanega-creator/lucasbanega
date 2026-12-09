@@ -1470,6 +1470,23 @@ html.campaign-home.chapter-scroll-ready {
 .campaign-home .maker-screen > h2 { font-size: clamp(18px,2vw,25px); color: #6a6157; }
 .site-header.is-condensed .holiday-nav, #mobile-navigation .holiday-nav { color: #682f35; }
 .site-footer { background: #354638; color: #f5f1e9; }
-.site-footer a, .site-footer p, .site-footer .footer-label { color: inherit; }
+.site-footer > .wrap a, .site-footer > .wrap p, .site-footer > .wrap .footer-label { color: inherit; }
+.site-footer > .wrap .footer-bottom { color: #f5f1e9; border-top-color: rgb(245 241 233 / 28%); }
+.site-footer > .wrap a:focus-visible { outline-color: #f5f1e9; }
+.site-footer .launch-section { color: var(--color-ink); }
+.site-footer .launch-section a { color: var(--color-ink); }
+.site-footer .launch-section .small { color: var(--color-muted); }
+.site-footer .launch-section .form-status.error { color: var(--color-error); }
+.site-header:not(.is-condensed):not(.campaign-home .site-header) .holiday-nav,
+.campaign-home .site-header:not(.is-condensed):is(:hover, :focus-within) .holiday-nav { color: #682f35; }
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .campaign-home .site-header.is-condensed .collection-nav { gap: 20px; }
+  .campaign-home .site-header.is-condensed .collection-nav a { letter-spacing: .12em; }
+}
+@media (max-width: 599px) {
+  .campaign-home .campaign-copy { padding-inline: clamp(28px, 10vw, 52px); }
+  .campaign-home .campaign-copy h1 { font-size: clamp(26px, 7vw, 32px); }
+  .holiday-note { overflow-wrap: anywhere; }
+}
 .site-footer .wordmark img { filter: brightness(0) invert(1); }
 @media(max-width:599px) { .holiday-edition { margin-bottom: 14px; } .holiday-note { gap: 16px; } }
